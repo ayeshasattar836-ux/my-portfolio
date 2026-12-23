@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayesha Sattar | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: #111827;
+    padding: 20px 7%;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    color: #a78bfa;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #0f172a, #312e81);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #c4b5fd;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    line-height: 2;
+    max-width: 850px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    width: 250px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+@media(max-width: 850px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 5%;
+        background: #1e293b;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <h2 class="logo">Ayesha.</h2>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+<div>
+    <p>WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hi, I'm <span>Ayesha Sattar</span></h1>
+
+    <h2>BS Computer Science Student</h2>
+
+    <p>
+        I am passionate about technology, creativity,
+        programming and learning new skills.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+<h2>About Me</h2>
+
+<div class="about-box">
+    <p>
+        My name is Ayesha Sattar. I am a third-semester
+        BS Computer Science student at Government College
+        Women University Faisalabad.
+
+        I am interested in technology, web development,
+        artificial intelligence and creative activities.
+        I believe in learning new things and improving
+        my skills through practical experience.
+    </p>
+</div>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+<h2>My Education</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>BS Computer Science</h3>
+        <p>Government College Women University Faisalabad</p>
+        <p>Currently in 3rd Semester</p>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>ICS</p>
+        <p>Completed</p>
+    </div>
+
+    <div class="card">
+        <h3>Matriculation</h3>
+        <p>Completed</p>
+    </div>
+
+</div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="cards">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">C++</div>
+    <div class="card">Java</div>
+    <div class="card">Python</div>
+    <div class="card">MS Office</div>
+    <div class="card">Communication</div>
+    <div class="card">Teamwork</div>
+</div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience">
+<h2>My Experience</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Media Head</h3>
+        <p>
+            Worked in university society activities,
+            media coordination and event promotion.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Photography Head</h3>
+        <p>
+            Contributed to event photography
+            and creative media coverage.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>IEEE Society</h3>
+        <p>
+            Participated in student activities,
+            orientation and IEEE events at GCWUF.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+<h2>My Projects</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Personal Portfolio</h3>
+        <p>
+            A personal website using HTML,
+            CSS and JavaScript.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Smart Expense Tracker</h3>
+        <p>
+            A project idea for managing daily expenses.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>AI Projects</h3>
+        <p>
+            Learning artificial intelligence
+            and search algorithms.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Achievements Section -->
+<section id="achievements">
+<h2>Achievements & Activities</h2>
+
+<div class="about-box">
+    <p>
+        • Participated in university society activities.<br>
+        • Contributed to IEEE events and membership activities.<br>
+        • Developed interest in AI and technology.<br>
+        • Completed academic and practical projects.
+    </p>
+</div>
+</section>
+
+<!-- Hobbies Section -->
+<section id="hobbies">
+<h2>My Hobbies</h2>
+
+<div class="cards">
+    <div class="card">🎨 Painting</div>
+    <div class="card">🧁 Baking</div>
+    <div class="card">✈️ Travelling</div>
+    <div class="card">🏸 Badminton</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<div class="about-box">
+    <p>Email: your-email@example.com</p>
+    <p>Location: Faisalabad, Pakistan</p>
+    <p>Let's connect and share ideas!</p>
+
+    <a href="mailto:your-email@example.com" class="btn">
+        Send Me an Email
+    </a>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 Ayesha Sattar | Personal Portfolio</p>
+    <p>Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+function toggleMenu() {
+    let menu = document.getElementById("navLinks");
+    menu.classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
